@@ -1,0 +1,5 @@
+{
+  "name": "WatchOS Prototyper",
+  "description": "A high-fidelity smartwatch interface simulator with haptic feedback integration and AI-powered design analysis.",
+  "requestFramePermissions": []
+}
